@@ -1,0 +1,13 @@
+{
+  "name": "stlc-management-system",
+  "version": "1.0.0",
+  "description": "Software Testing Lifecycle Management System - Test Plan, Scenarios, Cases, Defects, Reporting, Estimation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
